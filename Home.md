@@ -9,3 +9,4 @@ in addition, you can watch an effective automaticlly game instead.
 * to run the game it is necessary to have the server(a jar file).
 * to test the progrem, it's necessary to have JUnit libery (we used version 5); used to test and review all the functions in the program- optimally.
 
+hope you will enjoy!
