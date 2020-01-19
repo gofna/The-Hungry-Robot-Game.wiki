@@ -1,4 +1,4 @@
-so... how to play a game?
+**so... how to play a game?**
 
 first, you need to run the program in the class MyGameGui.
 
