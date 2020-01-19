@@ -28,6 +28,7 @@ and scenario number 0-
 ![0](https://user-images.githubusercontent.com/57867811/72686168-5c1f1f80-3afa-11ea-9262-1279544cb57c.png)
 
 when the game is over, you can save the game as a KML file if you press on button "file"->"save as KML".
+note to do that just after the game.
 
 goodlack! :)
 
