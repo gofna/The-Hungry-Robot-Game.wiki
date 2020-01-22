@@ -1,7 +1,9 @@
 **Welcome to the The-Hungry-Robot-Game wiki!**
 
 the hungry robot is a game, writing in Java, that allow you to play with robots, and try to eat fruits as much as you can, before the time will end!
+
 you can also watch an effective automaticlly game instead.
+
 In addition, you have an options to see you'r results and your results in comparison to other players from a data base.
 
 **what do you need to run the game?**
