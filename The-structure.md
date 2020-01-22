@@ -39,7 +39,7 @@ fruit has a few parametars according to the server - location, type(banana or ap
 
 **gameClient:**
 
-- MyGameGui class represent a graphical game by using the GameServer API.
++ MyGameGui class represent a graphical game by using the GameServer API.
  the class allowing to choose a scenario to the game, place the robots and play the game
 manually or watch a automatic mode game. 
 
@@ -48,23 +48,23 @@ in addition, the class allowing to displays the score , and the time left to the
 the manually game allow to play the game by mouse press (on a robot, and the on node on
 the graph).
 
-- recordsTable class used to allow retrieval from MySQL Data-Base information such as-
++ recordsTable class used to allow retrieval from MySQL Data-Base information such as-
  1. how many times did you play 
  2. you'r maximum open level 
  3. the best score each level 
  4. you'r position in each level in relation to others in the data-base.
 
-- autoGame class represent a automatic game.
++ autoGame class represent a automatic game.
 
 the class allowing an effective automatic game ,
 by move the robots to an edges on the graph with a fruit, in shortest path.
 
-- KML_loger class create a KML file to the automatic game from the class "MyGameGui". 
++ KML_loger class create a KML file to the automatic game from the class "MyGameGui". 
 the name of the file will be the scenario number of the game, and the file will save in a folder call "KML_games".
 
 KML is a file format used to display geographic data in an Earth browser such as Google Earth.
 
-- SimpleGameClient class- represents a simple example for using the GameServer API.
++ SimpleGameClient class- represents a simple example for using the GameServer API.
 
 **gui:**
 
