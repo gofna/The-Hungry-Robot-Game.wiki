@@ -48,6 +48,12 @@ in addition, the class allowing to displays the score , and the time left to the
 the manually game allow to play the game by mouse press (on a robot, and the on node on
 the graph).
 
+recordsTable class used to allow retrieval from MySQL Data-Base information such as-
+ 1. how many times did you play 
+ 2. you'r maximum open level 
+ 3. the best score each level 
+ 4. you'r position in each level in relation to others in the data-base.
+
 autoGame class represent a automatic game.
 
 the class allowing an effective automatic game ,
